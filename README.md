@@ -1,0 +1,2 @@
+# PinkHost
+Integrated hosting sollution.
