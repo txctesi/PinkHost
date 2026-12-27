@@ -1,0 +1,57 @@
+PINK HOST LICENSE
+
+Copyright (c) 2026 Dan Oancea. All rights reserved.
+
+Pink Host is proprietary software. It is free of charge, but it is not open
+source.
+
+1. What you may do
+   You may download, install and use Pink Host free of charge, for private or
+   commercial purposes, on as many servers as you want. You may host the sites,
+   databases and mail of your own customers on it. You may keep copies for your
+   own backups.
+
+2. What you may not do without written permission from Dan Oancea ("the Owner")
+   a) sell, rent, lend or sublicense Pink Host itself;
+   b) publish it or share it from another place; send people to the official
+      download page instead;
+   c) offer it under another name or as part of another product;
+   d) change it, or make another work based on it;
+   e) decompile, disassemble or reverse engineer it;
+   f) remove notices about the Owner or about this license;
+   g) use the names "Pink Host" and "Pink Solutions" or their logos as your own.
+   Where the law gives you a right that a contract cannot take away, that right
+   stays, and only to the extent the law requires.
+
+3. Your data
+   Your sites, databases, mail and settings are yours. This license gives the
+   Owner no right over them.
+
+4. Later versions and end of the license
+   This license covers the versions of Pink Host that come with it. Later
+   versions may come with other terms, including a price. You may keep using the
+   versions you already have under this license.
+   The license ends if you break it. You must then stop using Pink Host and
+   delete every copy. You may use it for up to 30 more days only to move your
+   sites, databases and mail to another server.
+
+5. No warranty
+   Pink Host is provided "as is", without any warranty, to the extent the law
+   allows this.
+
+6. Liability
+   To the extent the law allows, the Owner is not liable for lost data, lost
+   profit, downtime or other indirect damage. Nothing here limits liability that
+   the law does not allow to be limited, such as for intent or gross negligence.
+
+7. Software made by others
+   Pink Host contains libraries made by others, under their own licenses, listed
+   in THIRD-PARTY-NOTICES. The programs it installs from Debian and from other
+   repositories are not part of Pink Host and keep their own licenses. This
+   license does not limit the rights those licenses give you.
+
+8. Law
+   This license is governed by the law of Romania. Disputes go to the competent
+   courts in Bucharest, unless the law gives you the right to another court.
+
+Contact: dan.oancea@wikit.ro
